@@ -1,0 +1,204 @@
+[1/2] Compiling SecureCloud CloudSim 3.0.3 project using local jars...
+[2/2] Running SecureCloud Simulation...
+========================================================================
+   SecureCloud - Secure Cloud Hosting Platform Simulation (CloudSim)    
+========================================================================
+Initialising...
+Topology file: resources/securecloud_topology.brite
+------------------------------------------------------------------------
+[NetworkTopology] SecureCloud Network Initialized Successfully
+  Topology File     : resources/securecloud_topology.brite
+  Graph Size        : 7 Nodes, 6 Edges (BRITE Edges 1..6)
+  Broker Entity ID  : 3 -> Mapped to Node 0 (Core Router)
+  Datacenter ID     : 2 -> Mapped to Node 3 (Primary DC Entry)
+  Network Enabled   : true
+  Base Broker<->DC  : 3.00 (Node 0 -> Node 1 -> Node 3)
+  Per-Service BRITE Routing Verification (applied by ServiceAwareBroker):
+    - Secure Web Hosting   -> Node 3 | BRITE Delay:  3.0 ms (+0.0 extra) | Access BW: 1,000 Mbps
+    - Isolated VPS         -> Node 4 | BRITE Delay:  3.0 ms (+0.0 extra) | Access BW: 1,000 Mbps
+    - Firewall & IDS/WAF   -> Node 5 | BRITE Delay:  3.5 ms (+0.5 extra) | Access BW: 2,000 Mbps
+    - Encrypted Backup     -> Node 6 | BRITE Delay:  5.0 ms (+2.0 extra) | Access BW: 2,000 Mbps
+  Note: BRITE link delays are actively enforced on Cloudlet submissions;
+        BRITE bandwidths are modeled topologically (no packet-level throttling in CloudSim 3.0.3).
+------------------------------------------------------------------------
+Starting CloudSim version 3.0
+SecureCloud_DC is starting...
+SecureCloud_Broker is starting...
+Entities started.
+0.0: SecureCloud_Broker: Cloud Resource List received with 1 resource(s)
+6.0: SecureCloud_Broker: Trying to Create VM #4 in SecureCloud_DC
+6.0: SecureCloud_Broker: Trying to Create VM #5 in SecureCloud_DC
+6.0: SecureCloud_Broker: Trying to Create VM #8 in SecureCloud_DC
+6.0: SecureCloud_Broker: Trying to Create VM #6 in SecureCloud_DC
+6.0: SecureCloud_Broker: Trying to Create VM #7 in SecureCloud_DC
+6.0: SecureCloud_Broker: Trying to Create VM #9 in SecureCloud_DC
+6.0: SecureCloud_Broker: Trying to Create VM #0 in SecureCloud_DC
+6.0: SecureCloud_Broker: Trying to Create VM #1 in SecureCloud_DC
+6.0: SecureCloud_Broker: Trying to Create VM #2 in SecureCloud_DC
+6.0: SecureCloud_Broker: Trying to Create VM #3 in SecureCloud_DC
+12.1: SecureCloud_Broker: VM #4 has been created in Datacenter #2, Host #0
+12.1: SecureCloud_Broker: VM #5 has been created in Datacenter #2, Host #0
+12.1: SecureCloud_Broker: VM #8 has been created in Datacenter #2, Host #1
+12.1: SecureCloud_Broker: VM #6 has been created in Datacenter #2, Host #0
+12.1: SecureCloud_Broker: VM #7 has been created in Datacenter #2, Host #0
+12.1: SecureCloud_Broker: VM #9 has been created in Datacenter #2, Host #2
+12.1: SecureCloud_Broker: VM #0 has been created in Datacenter #2, Host #1
+12.1: SecureCloud_Broker: VM #1 has been created in Datacenter #2, Host #1
+12.1: SecureCloud_Broker: VM #2 has been created in Datacenter #2, Host #1
+12.1: SecureCloud_Broker: VM #3 has been created in Datacenter #2, Host #1
+12.1: SecureCloud_Broker: Sending cloudlet 0 to VM #0
+12.1: SecureCloud_Broker: Sending cloudlet 1 to VM #1
+12.1: SecureCloud_Broker: Sending cloudlet 2 to VM #2
+12.1: SecureCloud_Broker: Sending cloudlet 3 to VM #3
+12.1: SecureCloud_Broker: Sending cloudlet 4 to VM #0
+12.1: SecureCloud_Broker: Sending cloudlet 5 to VM #1
+12.1: SecureCloud_Broker: Sending cloudlet 6 to VM #2
+12.1: SecureCloud_Broker: Sending cloudlet 7 to VM #3
+12.1: SecureCloud_Broker: Sending cloudlet 8 to VM #0
+12.1: SecureCloud_Broker: Sending cloudlet 9 to VM #1
+12.1: SecureCloud_Broker: Sending cloudlet 10 to VM #2
+12.1: SecureCloud_Broker: Sending cloudlet 11 to VM #3
+12.1: SecureCloud_Broker: Sending cloudlet 12 to VM #0
+12.1: SecureCloud_Broker: Sending cloudlet 13 to VM #1
+12.1: SecureCloud_Broker: Sending cloudlet 14 to VM #2
+12.1: SecureCloud_Broker: Sending cloudlet 15 to VM #4
+12.1: SecureCloud_Broker: Sending cloudlet 16 to VM #5
+12.1: SecureCloud_Broker: Sending cloudlet 17 to VM #6
+12.1: SecureCloud_Broker: Sending cloudlet 18 to VM #7
+12.1: SecureCloud_Broker: Sending cloudlet 19 to VM #4
+12.1: SecureCloud_Broker: Sending cloudlet 20 to VM #5
+12.1: SecureCloud_Broker: Sending cloudlet 21 to VM #6
+12.1: SecureCloud_Broker: Sending cloudlet 22 to VM #7
+12.1: SecureCloud_Broker: Sending cloudlet 23 to VM #4
+12.1: SecureCloud_Broker: Sending cloudlet 24 to VM #5
+12.1: SecureCloud_Broker: Sending cloudlet 25 to VM #6
+12.1: SecureCloud_Broker: Sending cloudlet 26 to VM #7
+12.1: SecureCloud_Broker: Sending cloudlet 27 to VM #4
+12.1: SecureCloud_Broker: Sending cloudlet 28 to VM #5
+12.1: SecureCloud_Broker: Sending cloudlet 29 to VM #6
+12.1: SecureCloud_Broker: Sending cloudlet 30 to VM #8 (service BRITE extra delay +2.0)
+12.1: SecureCloud_Broker: Sending cloudlet 31 to VM #9 (service BRITE extra delay +2.0)
+12.1: SecureCloud_Broker: Sending cloudlet 32 to VM #8 (service BRITE extra delay +2.0)
+12.1: SecureCloud_Broker: Sending cloudlet 33 to VM #9 (service BRITE extra delay +2.0)
+12.1: SecureCloud_Broker: Sending cloudlet 34 to VM #8 (service BRITE extra delay +2.0)
+12.1: SecureCloud_Broker: Sending cloudlet 35 to VM #9 (service BRITE extra delay +2.0)
+12.1: SecureCloud_Broker: Sending cloudlet 36 to VM #8 (service BRITE extra delay +2.0)
+12.1: SecureCloud_Broker: Sending cloudlet 37 to VM #9 (service BRITE extra delay +2.0)
+12.1: SecureCloud_Broker: Sending cloudlet 38 to VM #8 (service BRITE extra delay +2.0)
+12.1: SecureCloud_Broker: Sending cloudlet 39 to VM #9 (service BRITE extra delay +2.0)
+12.1: SecureCloud_Broker: Sending cloudlet 40 to VM #4 (service BRITE extra delay +0.5)
+12.1: SecureCloud_Broker: Sending cloudlet 41 to VM #5 (service BRITE extra delay +0.5)
+12.1: SecureCloud_Broker: Sending cloudlet 42 to VM #6 (service BRITE extra delay +0.5)
+12.1: SecureCloud_Broker: Sending cloudlet 43 to VM #7 (service BRITE extra delay +0.5)
+12.1: SecureCloud_Broker: Sending cloudlet 44 to VM #4 (service BRITE extra delay +0.5)
+12.1: SecureCloud_Broker: Sending cloudlet 45 to VM #5 (service BRITE extra delay +0.5)
+12.1: SecureCloud_Broker: Sending cloudlet 46 to VM #6 (service BRITE extra delay +0.5)
+12.1: SecureCloud_Broker: Sending cloudlet 47 to VM #7 (service BRITE extra delay +0.5)
+12.1: SecureCloud_Broker: Sending cloudlet 48 to VM #4 (service BRITE extra delay +0.5)
+12.1: SecureCloud_Broker: Sending cloudlet 49 to VM #5 (service BRITE extra delay +0.5)
+57.098: SecureCloud_Broker: Cloudlet 3 received
+58.098: SecureCloud_Broker: Cloudlet 0 received
+62.098: SecureCloud_Broker: Cloudlet 1 received
+65.098: SecureCloud_Broker: Cloudlet 7 received
+66.098: SecureCloud_Broker: Cloudlet 2 received
+66.6: SecureCloud_Broker: Cloudlet 43 received
+68.09875: SecureCloud_Broker: Cloudlet 40 received
+69.09774999999999: SecureCloud_Broker: Cloudlet 11 received
+70.09674999999999: SecureCloud_Broker: Cloudlet 4 received
+73.59749999999998: SecureCloud_Broker: Cloudlet 41 received
+73.70749999999998: SecureCloud_Broker: Cloudlet 42 received
+74.09749999999998: SecureCloud_Broker: Cloudlet 5 received
+75.09999999999998: SecureCloud_Broker: Cloudlet 30 received
+77.84999999999998: SecureCloud_Broker: Cloudlet 31 received
+78.09799999999998: SecureCloud_Broker: Cloudlet 8 received
+78.09799999999998: SecureCloud_Broker: Cloudlet 6 received
+78.26599999999999: SecureCloud_Broker: Cloudlet 18 received
+79.49999999999999: SecureCloud_Broker: Cloudlet 32 received
+79.93249999999999: SecureCloud_Broker: Cloudlet 47 received
+82.0975: SecureCloud_Broker: Cloudlet 12 received
+82.0975: SecureCloud_Broker: Cloudlet 9 received
+82.2499: SecureCloud_Broker: Cloudlet 33 received
+82.79979999999999: SecureCloud_Broker: Cloudlet 34 received
+84.97375: SecureCloud_Broker: Cloudlet 15 received
+85.08375: SecureCloud_Broker: Cloudlet 36 received
+85.54995: SecureCloud_Broker: Cloudlet 35 received
+86.09795: SecureCloud_Broker: Cloudlet 13 received
+86.09795: SecureCloud_Broker: Cloudlet 10 received
+86.59944999999999: SecureCloud_Broker: Cloudlet 22 received
+87.19984999999998: SecureCloud_Broker: Cloudlet 38 received
+87.47384999999998: SecureCloud_Broker: Cloudlet 44 received
+87.74984999999998: SecureCloud_Broker: Cloudlet 37 received
+88.79722499999998: SecureCloud_Broker: Cloudlet 17 received
+89.94982499999999: SecureCloud_Broker: Cloudlet 39 received
+90.09782499999999: SecureCloud_Broker: Cloudlet 14 received
+90.47407499999998: SecureCloud_Broker: Cloudlet 16 received
+90.59932499999998: SecureCloud_Broker: Cloudlet 26 received
+90.98432499999998: SecureCloud_Broker: Cloudlet 46 received
+92.97432499999998: SecureCloud_Broker: Cloudlet 45 received
+99.28657499999998: SecureCloud_Broker: Cloudlet 19 received
+100.84875: SecureCloud_Broker: Cloudlet 48 received
+101.10974999999999: SecureCloud_Broker: Cloudlet 21 received
+104.78649999999999: SecureCloud_Broker: Cloudlet 20 received
+106.34875: SecureCloud_Broker: Cloudlet 49 received
+107.59925: SecureCloud_Broker: Cloudlet 23 received
+109.10974999999999: SecureCloud_Broker: Cloudlet 25 received
+111.59925: SecureCloud_Broker: Cloudlet 27 received
+113.09899999999999: SecureCloud_Broker: Cloudlet 24 received
+113.20899999999999: SecureCloud_Broker: Cloudlet 29 received
+117.09899999999999: SecureCloud_Broker: Cloudlet 28 received
+117.09899999999999: SecureCloud_Broker: All Cloudlets executed. Finishing...
+117.09899999999999: SecureCloud_Broker: Destroying VM #4
+117.09899999999999: SecureCloud_Broker: Destroying VM #5
+117.09899999999999: SecureCloud_Broker: Destroying VM #8
+117.09899999999999: SecureCloud_Broker: Destroying VM #6
+117.09899999999999: SecureCloud_Broker: Destroying VM #7
+117.09899999999999: SecureCloud_Broker: Destroying VM #9
+117.09899999999999: SecureCloud_Broker: Destroying VM #0
+117.09899999999999: SecureCloud_Broker: Destroying VM #1
+117.09899999999999: SecureCloud_Broker: Destroying VM #2
+117.09899999999999: SecureCloud_Broker: Destroying VM #3
+SecureCloud_Broker is shutting down...
+Simulation: No more future events
+CloudInformationService: Notify all CloudSim entities for shutting down.
+SecureCloud_DC is shutting down...
+SecureCloud_Broker is shutting down...
+Simulation completed.
+Simulation completed.
+
+======================================== SCENARIO COMPARISON TABLE ========================================
+Scenario               | Hosts | AvgExec(s) | AvgWait(s) | Makespan | ActCPU(%) | DcCPU(%) | Cost($)   | Host VM Placement
+----------------------------------------------------------------------------------------------------------------------------
+FirstFit_TimeShared    | 3     |     66.89 |      0.00 |   114.10 |    64.03% |   41.66% | $  692.49 | H0:4VMs | H1:5VMs | H2:1VMs | H3:0VMs
+FirstFit_SpaceShared   | 3     |     19.04 |     32.88 |   135.10 |    52.82% |   35.19% | $  508.10 | H0:4VMs | H1:5VMs | H2:1VMs | H3:0VMs
+BestFit_TimeShared     | 3     |     66.89 |      0.00 |   114.10 |    64.03% |   41.66% | $  692.49 | H0:5VMs | H1:4VMs | H2:1VMs | H3:0VMs
+BestFit_SpaceShared    | 3     |     19.04 |     32.88 |   135.10 |    52.82% |   35.19% | $  508.10 | H0:5VMs | H1:4VMs | H2:1VMs | H3:0VMs
+WorstFit_TimeShared    | 4     |     66.89 |      0.00 |   114.10 |    48.02% |   41.66% | $  692.49 | H0:2VMs | H1:2VMs | H2:1VMs | H3:5VMs
+WorstFit_SpaceShared   | 4     |     19.04 |     32.88 |   135.10 |    39.62% |   35.19% | $  508.10 | H0:2VMs | H1:2VMs | H2:1VMs | H3:5VMs
+
+================ VM CONFIGURATION COST BREAKDOWN (FirstFit_SpaceShared) ================
+VM Tier       | VMs | Cloudlets | CPU($)   | RAM($)   | Stor($)   | BW($)    | Total($)  | $/VM      | $/Task   
+-----------------------------------------------------------------------------------------------------------
+Standard      | 4   | 15        |    12.75 |    20.48 |     40.00 |     8.00 |     81.23 |     20.31 |      5.42
+Secure-Pro    | 4   | 25        |    36.00 |    40.96 |    100.00 |    16.00 |    192.96 |     48.24 |      7.72
+High-Backup   | 2   | 10        |    26.95 |    40.96 |    150.00 |    16.00 |    233.91 |    116.96 |     23.39
+
+================ VM POLICY DIFFERENTIATION TEST (HETEROGENEOUS HOSTS) ================
+  Hosts: H0=10,000 | H1=6,000 | H2=10,000 | H3=10,000 MIPS (Total=36,000 MIPS)
+  VMs  : [4,000 | 10,000 | 10,000 | 2,000 | 10,000] MIPS (Total=36,000 MIPS)
+  FirstFit  : Allocated 4/5 VMs | Placement: VM0->H0, VM1->H2, VM2->H3, VM3->H0, VM4->FAILED
+  BestFit   : Allocated 5/5 VMs | Placement: VM0->H1, VM1->H0, VM2->H2, VM3->H1, VM4->H3
+  WorstFit  : Allocated 4/5 VMs | Placement: VM0->H0, VM1->H2, VM2->H3, VM3->H0, VM4->FAILED
+======================================================================================
+
+================ EXECUTIVE ANALYSIS & ANSWERS ================
+1. Most Cost-Effective Scenario : FirstFit_SpaceShared (Total Cost = $508.10, Avg Exec = 19.04 s, Makespan = 135.10 s, Active Hosts = 3)
+2. Fastest Makespan Scenario    : FirstFit_TimeShared (Makespan = 114.10 s, Avg Wait = 0.00 s, Active CPU Util = 64.03%, Cost = $692.49)
+3. Cheapest VM Configuration    : Standard (Avg Cost/VM = $20.31, Avg Cost/Cloudlet = $5.42)
+==============================================================
+
+[CSV Export] Deliverables generated successfully:
+  -> output/securecloud_results.csv (50 cloudlets from FirstFit_SpaceShared)
+  -> output/scenario_comparison.csv (6 scenarios)
+  -> output/vm_config_cost_analysis.csv (3 VM configurations)
+
+SecureCloud simulation completed with ZERO errors.

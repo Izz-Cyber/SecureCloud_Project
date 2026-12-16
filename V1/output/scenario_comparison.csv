@@ -1,0 +1,7 @@
+Scenario,VmAllocationPolicy,CloudletScheduler,ActiveHosts,AvgExecutionTime,TotalExecutionTime,AvgWaitingTime,Makespan,ActiveExecWindow,CpuUtilizationPercent,DatacenterCpuUtilPercent,CpuCost,MemoryCost,StorageCost,BandwidthCost,TotalCost,HostDistribution
+FirstFit_TimeShared,FirstFit,TimeShared,3,66.89,3344.67,0.00,114.10,99.00,64.03,41.66,260.0907,102.4000,290.0000,40.0000,692.4907,"H0:4VMs | H1:5VMs | H2:1VMs | H3:0VMs"
+FirstFit_SpaceShared,FirstFit,SpaceShared,3,19.04,952.01,32.88,135.10,120.00,52.82,35.19,75.7010,102.4000,290.0000,40.0000,508.1010,"H0:4VMs | H1:5VMs | H2:1VMs | H3:0VMs"
+BestFit_TimeShared,BestFit,TimeShared,3,66.89,3344.67,0.00,114.10,99.00,64.03,41.66,260.0907,102.4000,290.0000,40.0000,692.4907,"H0:5VMs | H1:4VMs | H2:1VMs | H3:0VMs"
+BestFit_SpaceShared,BestFit,SpaceShared,3,19.04,952.01,32.88,135.10,120.00,52.82,35.19,75.7010,102.4000,290.0000,40.0000,508.1010,"H0:5VMs | H1:4VMs | H2:1VMs | H3:0VMs"
+WorstFit_TimeShared,WorstFit,TimeShared,4,66.89,3344.67,0.00,114.10,99.00,48.02,41.66,260.0907,102.4000,290.0000,40.0000,692.4907,"H0:2VMs | H1:2VMs | H2:1VMs | H3:5VMs"
+WorstFit_SpaceShared,WorstFit,SpaceShared,4,19.04,952.01,32.88,135.10,120.00,39.62,35.19,75.7010,102.4000,290.0000,40.0000,508.1010,"H0:2VMs | H1:2VMs | H2:1VMs | H3:5VMs"

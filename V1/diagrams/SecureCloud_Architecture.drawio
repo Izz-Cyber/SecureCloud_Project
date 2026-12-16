@@ -1,0 +1,69 @@
+<mxfile host="app.diagrams.net" modified="2026-11-27T18:00:00.000Z" agent="SecureCloud CloudSim Project" version="24.0.0" type="device">
+  <diagram id="securecloud-architecture" name="SecureCloud System Architecture">
+    <mxGraphModel dx="1180" dy="760" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <!-- Title -->
+        <mxCell id="arch-title" value="SecureCloud System Architecture in CloudSim 3.0.3" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=18;fontStyle=1;fontColor=#0F172A;" vertex="1" parent="1">
+          <mxGeometry x="250" y="15" width="620" height="35" as="geometry" />
+        </mxCell>
+        <!-- Layer 1: Cloud Users / Services -->
+        <mxCell id="l1" value="&lt;b&gt;Layer 1: Cloud Clients &amp; 50 Service Requests (Cloudlets)&lt;/b&gt;&lt;br&gt;Web Hosting (15) | Isolated VPS (15) | Encrypted Backup (10) | Firewall &amp; IDS/WAF (10)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F1F5F9;strokeColor=#475569;strokeWidth=2;fontSize=12;fontColor=#0F172A;" vertex="1" parent="1">
+          <mxGeometry x="120" y="65" width="880" height="60" as="geometry" />
+        </mxCell>
+        <!-- Layer 2: Broker & Network Layer -->
+        <mxCell id="l2-broker" value="&lt;b&gt;DatacenterBroker&lt;/b&gt;&lt;br&gt;SecureCloud_Broker&lt;br&gt;Service-to-VM Binding &amp; Submission" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=#1D4ED8;strokeWidth=2;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="160" y="160" width="360" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="l2-net" value="&lt;b&gt;CloudSim Network Layer (BRITE)&lt;/b&gt;&lt;br&gt;7 Nodes (1 Router, 2 Switches, 4 Servers) | 6 Edges&lt;br&gt;Broker (Node 0) &lt;-&gt; DC (Node 3) Delay: 3.00 ms" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E0F2FE;strokeColor=#0369A1;strokeWidth=2;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="580" y="160" width="380" height="70" as="geometry" />
+        </mxCell>
+        <!-- Layer 3: Datacenter Container -->
+        <mxCell id="dc-box" value="&lt;b&gt;Datacenter: SecureCloud_DC (x86 / Linux / Xen | UTC+3)&lt;/b&gt;&lt;br&gt;VM Allocation Policies: FirstFit / BestFit / WorstFit | Cost Model: CPU, RAM, Storage, BW" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;fillColor=#F8FAFC;strokeColor=#1E3A8A;strokeWidth=2.5;fontSize=12;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="80" y="270" width="960" height="330" as="geometry" />
+        </mxCell>
+        <!-- VM Tiers -->
+        <mxCell id="vm-a" value="&lt;b&gt;Tier A: Standard (4 VMs)&lt;/b&gt;&lt;br&gt;IDs 0-3 | 1 PE x 1,000 MIPS&lt;br&gt;1 GB RAM | 20 GB | 1 Gbps&lt;br&gt;Web Hosting ($20.31/VM)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#CCFBF1;strokeColor=#0F766E;strokeWidth=2;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="115" y="335" width="270" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="vm-b" value="&lt;b&gt;Tier B: Secure-Pro (4 VMs)&lt;/b&gt;&lt;br&gt;IDs 4-7 | 2 PEs x 2,000 MIPS&lt;br&gt;2 GB RAM | 50 GB | 2 Gbps&lt;br&gt;Isolated VPS &amp; WAF/IDS ($48.24/VM)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#B45309;strokeWidth=2;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="425" y="335" width="270" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="vm-c" value="&lt;b&gt;Tier C: High-Backup (2 VMs)&lt;/b&gt;&lt;br&gt;IDs 8-9 | 4 PEs x 2,500 MIPS&lt;br&gt;4 GB RAM | 150 GB | 4 Gbps&lt;br&gt;Encrypted Backup ($116.96/VM)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FCE7F3;strokeColor=#BE185D;strokeWidth=2;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="735" y="335" width="270" height="85" as="geometry" />
+        </mxCell>
+        <!-- Physical Hosts -->
+        <mxCell id="h0" value="&lt;b&gt;Host 0&lt;/b&gt;&lt;br&gt;4 PEs x 4,000 MIPS&lt;br&gt;16 GB RAM | 1 TB | 10G" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E2E8F0;strokeColor=#334155;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="115" y="475" width="200" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="h1" value="&lt;b&gt;Host 1&lt;/b&gt;&lt;br&gt;4 PEs x 4,000 MIPS&lt;br&gt;16 GB RAM | 1 TB | 10G" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E2E8F0;strokeColor=#334155;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="345" y="475" width="200" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="h2" value="&lt;b&gt;Host 2&lt;/b&gt;&lt;br&gt;4 PEs x 4,000 MIPS&lt;br&gt;16 GB RAM | 1 TB | 10G" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E2E8F0;strokeColor=#334155;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="575" y="475" width="200" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="h3" value="&lt;b&gt;Host 3&lt;/b&gt;&lt;br&gt;4 PEs x 4,000 MIPS&lt;br&gt;16 GB RAM | 1 TB | 10G" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E2E8F0;strokeColor=#334155;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="805" y="475" width="200" height="75" as="geometry" />
+        </mxCell>
+        <!-- Layer 4: Analytics & Deliverables -->
+        <mxCell id="l4" value="&lt;b&gt;Reporting &amp; Cost Analytics Engine&lt;/b&gt;&lt;br&gt;CostCalculator.java + CsvExporter.java -&gt; securecloud_results.csv | scenario_comparison.csv | vm_config_cost_analysis.csv" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#047857;strokeWidth=2;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="120" y="635" width="880" height="55" as="geometry" />
+        </mxCell>
+        <!-- Connectors -->
+        <mxCell id="c1" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#1D4ED8;strokeWidth=2;" edge="1" parent="1" source="l1" target="l2-broker">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c2" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#0369A1;strokeWidth=2;" edge="1" parent="1" source="l2-broker" target="l2-net">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#1E3A8A;strokeWidth=2;" edge="1" parent="1" source="l2-broker" target="dc-box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#047857;strokeWidth=2;" edge="1" parent="1" source="dc-box" target="l4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

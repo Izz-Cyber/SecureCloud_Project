@@ -1,0 +1,4 @@
+VmConfiguration,VmCount,CloudletCount,CpuCost,MemoryCost,StorageCost,BandwidthCost,TotalCost,AvgCostPerVm,AvgCostPerCloudlet,AvgExecutionTime
+Standard,4,15,12.7500,20.4800,40.0000,8.0000,81.2300,20.3075,5.4153,17.00
+Secure-Pro,4,25,36.0000,40.9600,100.0000,16.0000,192.9600,48.2400,7.7184,17.10
+High-Backup,2,10,26.9510,40.9600,150.0000,16.0000,233.9110,116.9555,23.3911,26.95
